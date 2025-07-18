@@ -17,9 +17,13 @@ For the Enterprise: Solve challenges of regulatory compliance (GDPR, SOX, HIPAA)
 Your journey with ADPA starts here. Choose the path that best fits your role.
 
 I am a...	My First Step Is To...
+
 Business Analyst / PM	📖 [[Understand Supported Frameworks (BABOK, PMBOK, DMBOK)]]
+
 Developer / Integrator	💻 [[Developer Quick Start & Setup Guide]]
+
 Administrator / DevOps	⚙️ [[Configure AI Providers & Integrations]]
+
 Everyone	🏛️ [[Review the High-Level Architecture Overview]]
 
 🧭 Key Documentation & Resources
