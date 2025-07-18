@@ -31,8 +31,11 @@ Everyone	🏛️ [[Review the High-Level Architecture Overview]]
 This is your map to the most important parts of the framework.
 
 Category	Description	Key Links
+
 Core Concepts	Understand the fundamentals of ADPA.	[[High-Level Architecture]]<br>[[Supported Industry Frameworks]]<br>[[AI Provider Configuration]]<br>[[Enterprise Compliance Features]]
+
 How-To Guides	Practical, step-by-step instructions for common tasks.	[[How to Generate Your First Document]]<br>[[How to Use the REST API]]<br>[[How to Publish to Confluence]]<br>[[How to Upload to SharePoint]]
+
 Reference	Detailed specifications and lists.	[[Full CLI Command Reference]]<br>[[REST API Specification (Swagger)]]<br>[[Available Document Templates]]<br>[[Project Structure]]
 
 🔗 Important Links
